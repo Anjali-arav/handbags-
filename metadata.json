@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Handbags",
+  "description": "An elegant and luxurious e-commerce store for premium handbags, featuring an intuitive catalog, shopping cart, customer panel, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
